@@ -1,6 +1,6 @@
 # ExamBoard
 
-**ExamBoard** 是一個基於 [Nuxt.js](https://nuxt.com/) 開發的現代化考試管理與顯示面板。它旨在為考試環境提供精準的計時、透明的資訊揭露以及即時的公告推送，提升考場的專業性與效率。
+**ExamBoard** 是一個基於 [Vue.js](https://vuejs.org/) 開發的現代化考試管理與顯示面板。它旨在為考試環境提供精準的計時、透明的資訊揭露以及即時的公告推送，提升考場的專業性與效率。
 
 ## 核心功能
 
@@ -12,7 +12,7 @@
 
 ## 技術棧
 
-* **框架**: [Nuxt 3](https://nuxt.com/)
+* **框架**: Rspack + Vue 3 (Setup) + Pinia + Vue Router + VueUse + TanStack Query + Vitest
 * **語言**: TypeScript
 * **UI 框架**: [Nuxt UI](https://ui.nuxt.com/) / [Tailwind CSS](https://tailwindcss.com/)
 * **狀態管理**: Pinia / useState
